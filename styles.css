@@ -1,0 +1,168 @@
+:root {
+  --navy: #071633;
+  --navy-deep: #041026;
+  --blue: #1d4e89;
+  --blue-bright: #3d7ec9;
+  --white: #ffffff;
+  --ink: #0c1b33;
+  --muted: #c5d4ea;
+  --card-muted: #4a5d78;
+  --shadow: 0 18px 40px rgba(2, 8, 20, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(1200px 500px at 50% -10%, #16386b 0%, transparent 60%),
+    linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+}
+
+.hero {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 4.5rem 1.25rem 2rem;
+  text-align: center;
+  color: var(--white);
+}
+
+.location {
+  margin: 0 0 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(3.5rem, 12vw, 6.5rem);
+  line-height: 0.95;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.bio {
+  margin: 1.25rem auto 0;
+  max-width: 28rem;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+#follow-btn {
+  margin-top: 1.75rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.9rem 1.5rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--white);
+  background: linear-gradient(180deg, var(--blue-bright), var(--blue));
+  box-shadow: 0 8px 24px rgba(29, 78, 137, 0.45);
+  cursor: pointer;
+}
+
+#follow-btn:hover {
+  filter: brightness(1.08);
+}
+
+#follow-btn:focus-visible {
+  outline: 3px solid var(--white);
+  outline-offset: 3px;
+}
+
+.thanks {
+  margin: 1rem 0 0;
+  font-weight: 600;
+  color: var(--white);
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem 4rem;
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 800px) {
+  main {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+  }
+}
+
+.card {
+  background: var(--white);
+  border-radius: 1.25rem;
+  padding: 1.5rem 1.35rem 1.6rem;
+  box-shadow: var(--shadow);
+}
+
+h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.card p,
+.goals {
+  margin: 0;
+  color: var(--card-muted);
+  line-height: 1.6;
+}
+
+.skills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.skills li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 0.75rem;
+  background: #f3f7fc;
+}
+
+.skill-name {
+  font-weight: 600;
+}
+
+.skill-level {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.goals {
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.goals li::marker {
+  color: var(--blue);
+  font-weight: 700;
+}

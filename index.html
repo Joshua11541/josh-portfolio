@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Josh — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="location">Portsmouth, UK</p>
+      <h1>Josh</h1>
+      <p class="bio">Support Worker learning Web Development, AI and YouTube</p>
+      <button type="button" id="follow-btn">Follow My Journey</button>
+      <p id="thanks" class="thanks" hidden>Thanks for following!</p>
+    </header>
+
+    <main>
+      <section class="card" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p>
+          I'm Josh, a Support Worker in Portsmouth. Day to day I help people,
+          and in my own time I'm learning to build for the web — from the
+          basics of a page through to how AI can be part of the work. I'm
+          documenting the process so the next step, a YouTube channel, has a
+          real story behind it.
+        </p>
+      </section>
+
+      <section class="card" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">My Skills</h2>
+        <ul class="skills">
+          <li>
+            <span class="skill-name">HTML</span>
+            <span class="skill-level">Learning</span>
+          </li>
+          <li>
+            <span class="skill-name">CSS</span>
+            <span class="skill-level">Learning</span>
+          </li>
+          <li>
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-level">Learning</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" aria-labelledby="goals-heading">
+        <h2 id="goals-heading">My Goals</h2>
+        <ol class="goals">
+          <li>Build websites</li>
+          <li>Learn AI</li>
+          <li>Start YouTube channel</li>
+        </ol>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
