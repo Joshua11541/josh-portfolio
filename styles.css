@@ -85,6 +85,17 @@ h1 {
   outline-offset: 3px;
 }
 
+.work-btn {
+ display: inline-block;
+ margin: 0.75rem 0 0 0.75rem;
+ padding: 0.9rem 1.5rem;
+ border: 2px solid var(--white);
+ border-radius: 999px;
+ color: var(--white);
+ font-weight: 600;
+ text-decoration: none;
+}
+
 .thanks {
   margin: 1rem 0 0;
   font-weight: 600;
